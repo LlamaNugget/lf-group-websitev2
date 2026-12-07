@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logistic Facilitators (LF) | Integrated Logistics Holding Group</title>
+  <meta name="description" content="Logistic Facilitators (LF) is a strategic holding company uniting specialist operating companies across freight, warehousing, customs compliance, and fleet advisory." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body class="demo-mode">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle demo bar so reviewers can toggle placeholder markers on/off -->
+  <div class="demo-bar" id="demo-bar" role="region" aria-label="Demo template controls">
+    <div class="container demo-bar__inner">
+      <div class="demo-bar__text">
+        <span class="demo-bar__dot" aria-hidden="true"></span>
+        <span id="demo-bar-message">Demo Template Preview — Placeholder content is highlighted.</span>
+      </div>
+      <button
+        type="button"
+        id="demo-mode-toggle"
+        class="demo-bar__toggle"
+        aria-pressed="true"
+      >
+        <span class="demo-bar__toggle-indicator" aria-hidden="true"></span>
+        <span id="demo-toggle-label">Placeholder Markers: ON</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Primary sticky header -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a href="#home" class="brand" aria-label="Logistic Facilitators (LF) Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="8" fill="#14171C" />
+            <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="7.25" stroke="#2D333D" stroke-width="1.5" />
+            <path d="M9 11H14V25H21V29H9V11Z" fill="#FFFFFF" />
+            <path d="M21 11H31V15H25V18.5H30V22.5H25V29H21V11Z" fill="#C81E2B" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong class="brand__name" id="header-brand-full">Logistic Facilitators</strong>
+          <span class="brand__sub">Holding Group (LF)</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list" id="desktop-nav-list"></ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#contact" class="btn btn--primary btn--sm header__cta">Partner With LF</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile navigation drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer__backdrop" data-close-drawer></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <div class="mobile-drawer__header">
+        <span class="mobile-drawer__title">Navigation</span>
+        <button type="button" class="icon-btn" id="drawer-close" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <ul class="mobile-nav-list" id="mobile-nav-list"></ul>
+      <div class="mobile-drawer__footer">
+        <a href="#contact" class="btn btn--primary btn--full" data-close-drawer>Start a Group Inquiry</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dedicated multi-page view container (only one active page visible at a time) -->
+  <main id="main-content" class="page-stage">
+    <!-- Page 1: Home -->
+    <div class="page-view is-active" data-page="home">
+      <section class="hero" id="home" aria-labelledby="hero-heading"></section>
+    </div>
+
+    <!-- Page 2: Group & Structure -->
+    <div class="page-view" data-page="structure" hidden>
+      <section class="section section--dark" id="holding-structure" aria-labelledby="structure-heading"></section>
+      <section class="section section--light" id="group-overview" aria-labelledby="overview-heading"></section>
+    </div>
+
+    <!-- Page 3: Operating Companies -->
+    <div class="page-view" data-page="companies" hidden>
+      <section class="section section--subtle" id="companies" aria-labelledby="companies-heading"></section>
+    </div>
+
+    <!-- Page 4: Services -->
+    <div class="page-view" data-page="services" hidden>
+      <section class="section section--light" id="services" aria-labelledby="services-heading"></section>
+    </div>
+
+    <!-- Page 5: Governance & FAQ -->
+    <div class="page-view" data-page="governance" hidden>
+      <section class="section section--dark" id="governance" aria-labelledby="governance-heading"></section>
+      <section class="section section--subtle" id="faq" aria-labelledby="faq-heading"></section>
+    </div>
+
+    <!-- Page 6: Contact -->
+    <div class="page-view" data-page="contact" hidden>
+      <section class="section section--light" id="contact" aria-labelledby="contact-heading"></section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Accessible Subsidiary Dossier Modal -->
+  <div class="modal" id="company-modal" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div
+      class="modal__dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-company-title"
+      tabindex="-1"
+    >
+      <div class="modal__header">
+        <div>
+          <span class="modal__code" id="modal-company-code"></span>
+          <h2 class="modal__title" id="modal-company-title"></h2>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close company details">&times;</button>
+      </div>
+      <div class="modal__body" id="modal-company-body"></div>
+    </div>
+  </div>
+
+  <!-- Live toast region for copy/form confirmations -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

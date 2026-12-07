@@ -1,0 +1,15 @@
+{
+  "name": "lf-group-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Logistic Facilitators (LF) corporate holding group demo website.",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check-only"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
